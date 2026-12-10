@@ -13,12 +13,12 @@ const defaultMissions = [
   },
   {
     title: "COLD CASE",
-    description: "Remove the garbage from the fridge.",
+    description: "Don't forget the garbage from the fridge.",
     done: false,
   },
   {
     title: "DIRTY BUSINESS",
-    description: "Clean out the drawer underneath the fruit and throw away unwanted items.",
+    description: "Declutter the drawer & cupboard underneath the fruit baseket",
     done: false,
   },
 ];
